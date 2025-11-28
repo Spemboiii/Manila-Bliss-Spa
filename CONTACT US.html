@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTACT US</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <img src="your-logo.png" class="navbar-logo" />
+
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <div class="dropdown">
+                    <a href="#">Products</a>
+                    <div class="dropdown-menu">
+                        <a href="essential-oils.html">Essential Oils</a>
+                        <a href="#">Scrubs</a>
+                        <a href="#">Wellness Items</a>
+                    </div>
+                </div>
+                <a href="CONTACT US.html">Contact Us</a>
+                <a href="FAQs.html">FAQs</a>
+                <a href="#">Our Branches</a>
+            </div>
+
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+
+        <div class="mobile-menu" id="mobileMenu">
+            <button class="close-menu" id="closeMenu">×</button>
+
+
+            <ul class="menu-links">
+                <li><a href="index.html">Home</a></li>
+                <li class="mobile-dropdown">
+                    <a class="dropdown-toggle">Products ▾</a>
+                    <ul class="mobile-submenu">
+                        <li><a href="ESSENTIAL OILS.html">Essential Oils</a></li>
+                        <li><a href="#">Scrubs</a></li>
+                        <li><a href="#">Wellness Items</a></li>
+                    </ul>
+                </li>
+                <li><a href="CONTACT US.html">Contact Us</a></li>
+                <li><a href="FAQs.html">FAQs</a></li>
+                <li><a href="#">Our Branches</a></li>
+            </ul>
+        </div>
+
+
+        <div class="nav-overlay" id="navOverlay"></div>
+    </header>
+
+    <main>
+        <section class="contact-section">
+            <div class="contact-image">
+                <img src="HELP DESK.jpg" alt="Staff assisting customer">
+            </div>
+
+            <div class="contact-form">
+                <h2>Contact Us</h2>
+                <p>
+                    Connect with us today to start your journey towards ultimate relaxation and rejuvenation.  
+                    Whether you have questions about our products, want to book an appointment, or simply want to say hello, we’re here to help.
+                </p>
+
+                <form action="THANK YOU.html" method="GET">
+                    <div class="row">
+                        <input type="text" placeholder="First Name" required>
+                        <input type="text" placeholder="Last Name" required>
+                    </div>
+
+                    <input type="email" placeholder="Email" required>
+
+                    <input type="text" placeholder="Mobile Number" required>
+
+                    <textarea placeholder="Message" rows="4" required></textarea>
+
+                    <button type="submit" class="send-btn">Send Message</button>
+                </form>
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="lux-footer">
+        <div class="lux-footer-inner">
+
+            <div class="lux-footer-left">
+                <img src="your-logo.png" class="lux-footer-logo" alt="Manila Bliss Spa Logo">
+                <p class="lux-footer-tagline">Wellness • Relaxation • Renewal</p>
+                <p class="lux-footer-copy">© Manila Bliss Spa 2025 · All Rights Reserved</p>
+            </div>
+
+            <div class="lux-footer-center">
+                <h4>Locations</h4>
+                <p>Mandaluyong</p>
+                <p>Quezon City</p>
+                <p>Makati</p>
+            </div>
+
+            <div class="lux-footer-right">
+                <h4>Connect With Us</h4>
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">TikTok</a>
+                <a href="#">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById("hamburger");
+        const navOverlay = document.getElementById("navOverlay");
+        const mobileMenu = document.getElementById("mobileMenu");
+        const closeMenu = document.getElementById("closeMenu");
+        
+        hamburger.addEventListener("click", () => {
+            hamburger.classList.toggle("open");
+            mobileMenu.classList.add("open");
+            navOverlay.classList.add("show");
+            document.body.classList.add("no-scroll");
+        });
+
+        closeMenu.addEventListener("click", closeAll);
+
+        navOverlay.addEventListener("click", closeAll);
+
+        function closeAll() {
+            hamburger.classList.remove("open");
+            mobileMenu.classList.remove("open");
+            navOverlay.classList.remove("show");
+            document.body.classList.remove("no-scroll");
+        }
+
+        const dropdownToggle = document.querySelector(".dropdown-toggle");
+        const mobileSubmenu = document.querySelector(".mobile-submenu");
+
+        dropdownToggle.addEventListener("click", () => {
+            mobileSubmenu.classList.toggle("show");
+        });
+
+        const faders = document.querySelectorAll(".fade-in");
+        const appear = new IntersectionObserver(
+            (entries, observe) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("visible");
+                        appear.unobserve(entry.target);
+                    }
+                });
+            },
+            { threshold: 0.2 }
+        );
+    
+        faders.forEach(el => appear.observe(el));
+
+    </script>
+
+    
+</body>
+</html>

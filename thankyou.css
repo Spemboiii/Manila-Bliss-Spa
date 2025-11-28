@@ -1,0 +1,41 @@
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 300px); 
+}
+
+.thankyou-container {
+    background: white;
+    padding: 35px;
+    width: 90%;
+    max-width: 420px;
+    text-align: center;
+    border-radius: var(--radius);
+    box-shadow: var(--card-shadow);
+}
+
+.thankyou-container h1 {
+    font-size: 2rem;
+    color: var(--accent-dark);
+    margin-bottom: 10px;
+}
+
+.thankyou-container p {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+.home-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: var(--accent);
+    color: white;
+    text-decoration: none;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.home-btn:hover {
+    background: var(--accent-dark);
+}

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manila Bliss Spa</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <nav class="navbar">
+        <img src="your-logo.png" class="navbar-logo" />
+        
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <div class="dropdown">
+                <a href="#">Products</a>
+                <div class="dropdown-menu">
+                    <a href="ESSENTIAL OILS.html">Essential Oils</a>
+                    <a href="#">Scrubs</a>
+                    <a href="#">Wellness Items</a>
+                </div>
+            </div>
+
+            <a href="CONTACT US.html">Contact Us</a>
+            <a href="FAQs.html">FAQs</a>
+            <a href="#">Our Branches</a>
+        </div>
+
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+
+        <button class="close-menu" id="closeMenu">×</button>
+
+        <ul class="menu-links">
+            <li><a href="HOME.html">Home</a></li>
+
+            <li class="mobile-dropdown">
+                <a class="dropdown-toggle">Products ▾</a>
+                <ul class="mobile-submenu">
+                    <li><a href="ESSENTIAL OILS.html">Essential Oils</a></li>
+                    <li><a href="#">Scrubs</a></li>
+                    <li><a href="#">Wellness Items</a></li>
+                </ul>
+            </li>
+
+            <li><a href="CONTACT US.html">Contact Us</a></li>
+            <li><a href="FAQs.html">FAQs</a></li>
+            <li><a href="#">Our Branches</a></li>
+        </ul>
+    </div>
+
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <main>
+        <section class="hero fade-in">
+            <video autoplay muted loop class="hero-video">
+                <source src="My-spa-video.mp4" type="video/mp4">
+            </video>
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+                <img src="your-logo.png" class="hero-logo">
+                <h3 class="hero-tagline">WELLNESS • RELAXATION • RENEWAL</h3>
+            </div>
+        </section>
+
+
+        <section id="services" class="categories fade-in">
+            <h2 class="section-title">Our Services</h2>
+            <div class="category-list">
+                <span>Signature Massage</span>
+                <span>Foot Spa</span>
+                <span>Facial Care</span>
+                <span>Body Scrub</span>
+                <span>Couples Package</span>
+                <span>Wellness Add-ons</span>
+            </div>
+        </section>
+
+        <section id="packages" class="featured fade-in">
+            <div class="feature">
+                <img src="spa-relax.jpg" alt="Relaxing Massage">
+                <h2>Essential</h2>
+                <h3>Massage + Foot Spa</h3>
+                <p>
+                    A beginner-friendly combo: 60-minute Swedish-style massage plus a 30-minute soothing foot spa. Perfect for everyday relaxation.
+                </p>
+                <a href="#book" class="shop-link">TRY NOW</a>
+            </div>
+
+            <div class="feature">
+                <img src="spa-deluxe.jpg" alt="Deluxe Package">
+                <h2>Deluxe</h2>
+                <h3>Body Scrub + Massage</h3>
+                <p>
+                    Exfoliate and glow: full-body scrub followed by a 75-minute therapeutic massage — great for a weekend treat.
+                </p>
+                <a href="#book" class="shop-link">TRY NOW</a>
+            </div>
+        </section>
+
+        <section class="icons">
+            <h2 class="section-title">Why Choose Us</h2>
+            <div class="icon-list">
+                <div class="icon-item">
+                    <h3>Affordable</h3>
+                    <a href="#packages" class="shop-link">VIEW PACKAGES</a>
+                </div>
+                <div class="icon-item">
+                    <h3>Professional</h3>
+                    <a href="#services" class="shop-link">OUR THERAPISTS</a>
+                </div>
+                <div class="icon-item">
+                    <h3>Convenient</h3>
+                    <a href="#book" class="shop-link">BOOK ONLINE</a>
+                </div>
+                <div class="icon-item">
+                    <h3>Sanitized</h3>
+                    <a href="#contact" class="shop-link">HEALTH & SAFETY</a>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="lux-products">
+            <h2 class="lux-title">Our Products</h2>
+            <div class="lux-grid">
+
+                <div class="lux-card">
+                    <img src="oil.jpg" alt="Essential Oil">
+                    <div class="lux-info">
+                        <h3>Essential Oil</h3>
+                        <span class="lux-sub">Relaxing Blend</span>
+                        <p>Perfect for home therapy.</p>
+                    </div>
+                </div>
+
+                <div class="lux-card">
+                    <img src="scrub.jpg" alt="Body Scrub">
+                    <div class="lux-info">
+                        <h3>Body Scrub</h3>
+                        <span class="lux-sub">Herbal Formula</span>
+                        <p>Softens and exfoliates the skin.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        
+        <section id="book" class="booking fade-in">
+            <h2 class="section-title">Book Online</h2>
+            <p class="booking-note">Choose your service and preferred schedule — we confirm via email or Facebook Messenger.</p>           
+
+            <form class="booking-form">
+                <label>Full Name</label>
+                <input type="text" required />
+                <label>Email</label>
+                <input type="email" required />
+                <label>Choose Service</label>
+                <select>
+                    <option>Signature Massage</option>
+                    <option>Foot Spa</option>
+                    <option>Body Scrub</option>
+                    <option>Facial Care</option>
+                </select>
+                <label>Date</label>
+                <input type="date" required />
+                <label>Time</label>
+                <input type="time" required />
+                <button type="submit" class="book-btn">Submit</button>
+            </form>
+        </section>
+    </main>
+    
+    <footer class="lux-footer">
+        <div class="lux-footer-inner">
+
+            <div class="lux-footer-left">
+                <img src="your-logo.png" class="lux-footer-logo" alt="Manila Bliss Spa Logo">
+                <p class="lux-footer-tagline">Wellness • Relaxation • Renewal</p>
+                <p class="lux-footer-copy">© Manila Bliss Spa 2025 · All Rights Reserved</p>
+            </div>
+
+            <div class="lux-footer-center">
+                <h4>Locations</h4>
+                <p>Mandaluyong</p>
+                <p>Quezon City</p>
+                <p>Makati</p>
+            </div>
+
+            <div class="lux-footer-right">
+                <h4>Connect With Us</h4>
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">TikTok</a>
+                <a href="#">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#book" class="floating-book">Book Now</a>
+
+    <script>
+        const hamburger = document.getElementById("hamburger");
+        const navOverlay = document.getElementById("navOverlay");
+        const mobileMenu = document.getElementById("mobileMenu");
+        const closeMenu = document.getElementById("closeMenu");
+        
+        hamburger.addEventListener("click", () => {
+            hamburger.classList.toggle("open");
+            mobileMenu.classList.add("open");
+            navOverlay.classList.add("show");
+            document.body.classList.add("no-scroll");
+        });
+
+        closeMenu.addEventListener("click", closeAll);
+
+        navOverlay.addEventListener("click", closeAll);
+
+        function closeAll() {
+            hamburger.classList.remove("open");
+            mobileMenu.classList.remove("open");
+            navOverlay.classList.remove("show");
+            document.body.classList.remove("no-scroll");
+        }
+
+        const dropdownToggle = document.querySelector(".dropdown-toggle");
+        const mobileSubmenu = document.querySelector(".mobile-submenu");
+
+        dropdownToggle.addEventListener("click", () => {
+            mobileSubmenu.classList.toggle("show");
+        });
+
+        const faders = document.querySelectorAll(".fade-in");
+        const appear = new IntersectionObserver(
+            (entries, observe) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("visible");
+                        appear.unobserve(entry.target);
+                    }
+                });
+            },
+            { threshold: 0.2 }
+        );
+    
+        faders.forEach(el => appear.observe(el));
+
+    </script>
+</body>
+</html>
